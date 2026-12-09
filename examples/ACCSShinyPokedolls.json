@@ -1,0 +1,5 @@
+{
+  "success": "<gold><b>ACCS</b></gold><white><b>ShinyPokedolls</b> |</white><reset> <green>Your PokéDoll is now shiny!</green>",
+  "alreadyShiny": "<gold><b>ACCS</b></gold><white><b>ShinyPokedolls</b> |</white><reset> <yellow>This PokéDoll is already shiny.</yellow>",
+  "failure": "<gold><b>ACCS</b></gold><white><b>ShinyPokedolls</b> |</white><reset> <red>This PokéDoll could not be converted.</red>"
+}

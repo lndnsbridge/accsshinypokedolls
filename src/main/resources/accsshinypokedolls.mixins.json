@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.accs.shinypokedolls.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["InteractionManagerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

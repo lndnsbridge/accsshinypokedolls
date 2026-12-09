@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "accsshinypokedolls",
+  "version": "${version}",
+  "name": "ACCSShinyPokedolls",
+  "description": "Converts placed Pokeblocks dolls using Shiny Cookies.",
+  "environment": "server",
+  "entrypoints": { "main": ["dev.accs.shinypokedolls.ShinyPokedolls"] },
+  "mixins": ["accsshinypokedolls.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cobblemon": "1.8.2",
+    "shinycookie": "0.2.1",
+    "pokeblocks": "1.5.0-1.21.1"
+  }
+}

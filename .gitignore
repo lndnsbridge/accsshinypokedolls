@@ -1,0 +1,44 @@
+# Build output and dependency caches
+.gradle/
+build/
+dist/
+out/
+coverage/
+node_modules/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Disposable local runtime and inspection
+run/
+runtime-test/
+inspection/
+*.log
+*.db
+*.db-*
+*.sqlite*
+*.wal
+*.shm
+*.bak
+*.backup
+*.tmp
+*.uploading
+*.previous
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+config/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "accsshinypokedolls_tests",
+  "version": "1.0.0",
+  "name": "ACCSShinyPokedolls isolated tests",
+  "environment": "server",
+  "entrypoints": {"fabric-gametest": ["dev.accs.shinypokedolls.DollGameTests"]},
+  "depends": {"accsshinypokedolls": "1.0.0"}
+}
